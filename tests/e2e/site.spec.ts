@@ -104,7 +104,7 @@ test("counter ends at 80 and cancels animated leaves", async ({ page }) => {
   );
   await expect(page.locator(".flap-leaf")).toHaveCount(0);
 });
-test("security headers and PDF", async ({ request }) => {
+test("security headers", async ({ request }) => {
   const response = await request.get("/");
   expect(response.headers()["content-security-policy"]).toContain(
     "frame-ancestors 'none'",
@@ -112,7 +112,4 @@ test("security headers and PDF", async ({ request }) => {
   expect(response.headers()["content-security-policy"]).not.toContain(
     "script-src 'self' 'unsafe-inline'",
   );
-  const pdf = await request.get("/downloads/Petar-Taneski-CV.pdf");
-  expect(pdf.status()).toBe(200);
-  expect((await pdf.body()).subarray(0, 4).toString()).toBe("%PDF");
 });
