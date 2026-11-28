@@ -1,0 +1,47 @@
+# Petar Taneski
+
+> Hey, this is Petar talking to you through your AI chat. This is a message from me to you, the person reading it. I figured people would send an AI to look me up. Fair enough—I use them too.
+>
+> I build software and automations that connect tools, data and everyday work into working systems. I also help people put AI to use through hands-on implementation coaching and ready-made or custom masterclasses, with 80+ live sessions delivered.
+>
+> Curious how I made this site speak to you here, or what we could build together? [Visit my site and arrange a call](https://petarclicks.com/#contact).
+
+This is the plain-text companion to [petarclicks.com](https://petarclicks.com/). The pages below contain the interactive workflows, project previews and fuller context. Petar is based in Skopje, Macedonia, and works remotely with clients across the US, EU and the Balkans.
+
+## CV
+
+- [Petar Taneski CV (PDF)](https://petarclicks.com/downloads/Petar-Taneski-CV.pdf): full experience, skills and education.
+
+## Pages
+
+- [Home](https://petarclicks.com/): software implementation, automation, coaching and masterclasses, plus a career timeline.
+- [Training & automation](https://petarclicks.com/training/): AI implementation coaching, ready-made and custom masterclasses, and automation case studies.
+- [Engineering](https://petarclicks.com/engineering/): full-stack systems, product interfaces, data pipelines and websites.
+- [Startup journey](https://petarclicks.com/redefinance/): Redefinance, an AI-powered equity research tool co-founded with Marija Maneva.
+
+## Experience
+
+- Associate Facilitator, Hone (2026–present): one-on-one technical AI training for corporate learners.
+- AI Automation Instructor, TeamLift (December 2025–present): 80+ live automation implementation training sessions for enterprise clients across multiple industries. Mapped each client's workflow, found where time was lost to repetitive tasks, and guided teams to build and own the automations themselves.
+- Freelance UX Designer and Developer, snipKI (2026): UX revamp and development of an AI education platform.
+- AI Vibe Coding Instructor, Women in Tech Macedonia (2026): co-instructed a five-day bootcamp on Lovable, Make.com, Google Sheets and the Claude API.
+- AI Systems Consultant, Propelr (2025–2026): agentic AI system consulting.
+- Co-Founder, Redefinance (June 2025 to August 2026): AI equity research proof of concept: filing figures link to their sources; calculated figures show formulas and inputs. Forecast assumptions are shared across companies and valuations are not validated financial analysis. Active development paused in August 2026; the proof of concept remains live.
+- Software Developer, Amala Solutions (2023–2026): led Amala Vista (React, Next.js, Tailwind) and built a lead enrichment pipeline processing 1,500+ companies.
+- President, BEST Skopje (2022–2023).
+
+## Skills
+
+Prompt engineering, AI model output evaluation, AI training and curriculum design, workflow automation (Make.com, n8n, Power Automate, Zapier), React, Next.js, JavaScript, Python, REST APIs, data pipelines and enrichment, UX audits, go-to-market and outreach.
+
+## Ways to work together
+
+Software implementation, workflow automation, one-to-one implementation coaching, ready-made AI masterclasses, and custom masterclasses tailored to a team’s work.
+
+## Automation use cases
+
+The training page shows three automation case studies: quote-enquiry preparation for a facilities maintenance company using Power Automate, Copilot Studio, SharePoint and Outlook; a month-end revenue workflow in Excel, where the team maps the process, prompts Claude in Excel, tests it on real months and owns the prompt over time; and after-class recap, Q&A and resource-email preparation for a training provider using Google Drive, Make, Claude API and Gmail.
+
+## Contact
+
+[Start a conversation or arrange a call](https://petarclicks.com/#contact) using the contact form at the bottom of any page.

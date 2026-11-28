@@ -1,0 +1,715 @@
+/* Scoped chapter layouts: capability first, evidence second. */
+@layer components {
+  .engineering-page .section {
+    padding-block: clamp(64px, 7vw, 108px);
+  }
+  .engineering-chapter {
+    display: flex;
+    align-items: baseline;
+    gap: 22px;
+    border-bottom: 1px solid #a3b3a480;
+    padding-bottom: 24px;
+    margin-bottom: 44px;
+  }
+  .engineering-chapter h2 {
+    font-size: clamp(38px, 5.3vw, 78px);
+    line-height: 1.06;
+    letter-spacing: -0.055em;
+  }
+  .chapter-number {
+    flex-shrink: 0;
+    font-family: var(--font-heading);
+    font-size: clamp(40px, 4.6vw, 68px);
+    font-weight: 600;
+    line-height: 0.9;
+    color: var(--color-green);
+    letter-spacing: -0.05em;
+  }
+  .chapter-extra {
+    margin-left: auto;
+    align-self: center;
+    flex-shrink: 0;
+  }
+  .chapter-extra .brand-logo {
+    width: 140px;
+    height: auto;
+    margin: 0;
+  }
+  .chapter-project {
+    font-size: 15px;
+    color: var(--color-muted);
+  }
+  .engineering-system {
+    background: #f0f4eb;
+  }
+  .system-intro {
+    max-width: 850px;
+    margin-bottom: 44px;
+  }
+  .system-intro h3,
+  .product-intro h3,
+  .pipeline-intro h3 {
+    font-size: clamp(26px, 3vw, 40px);
+    line-height: 1.2;
+  }
+  .system-intro p,
+  .product-intro p {
+    font-size: 18px;
+    line-height: 1.65;
+    margin-top: 16px;
+    max-width: 75ch;
+  }
+  .engineering-page .system-map {
+    margin-block: 32px 64px;
+  }
+  .engineering-page .map-node {
+    border-radius: 4px;
+    box-shadow: none;
+  }
+  .engineering-page .map-api {
+    border-top-width: 4px;
+  }
+  .engineering-page .map-label {
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .system-decisions {
+    padding-top: 32px;
+    border-top: 1px solid #bacbb4;
+  }
+  .decisions-title {
+    font-size: 25px;
+    margin-bottom: 28px;
+  }
+  .engineering-page .decision-notes {
+    display: block;
+    margin-bottom: 28px;
+  }
+  .engineering-page .decision-notes li {
+    grid-template-columns: 32px minmax(200px, 0.8fr) minmax(0, 1.2fr);
+    column-gap: 24px;
+    padding-block: 24px;
+  }
+  .engineering-page .decision-notes span {
+    grid-row: auto;
+  }
+  .engineering-page .decision-notes h4 {
+    font-size: 23px;
+    line-height: 1.25;
+  }
+  .engineering-page .decision-notes p {
+    margin: 0;
+    font-size: 16px;
+    max-width: 66ch;
+  }
+  .product-intro {
+    max-width: 780px;
+    margin-bottom: 32px;
+  }
+  .product-stage {
+    padding: clamp(10px, 2.5vw, 36px);
+    background: #e8eee3;
+    border-radius: 8px;
+  }
+  .product-stage .project-window {
+    max-width: 1100px;
+    margin-inline: auto;
+    box-shadow: 0 12px 35px #163e271a;
+  }
+  .engineering-product .project-screen {
+    aspect-ratio: 2.1;
+  }
+  .product-annotations {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 36px;
+    margin-block: 32px;
+  }
+  .product-annotations dt {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .product-annotations dt span {
+    font-size: 11px;
+    color: var(--color-green);
+    margin-right: 12px;
+  }
+  .product-annotations dd {
+    margin: 0;
+    font-size: 16px;
+    color: var(--color-muted);
+  }
+  .engineering-pipeline .engineering-chapter {
+    border-color: #ffffff40;
+  }
+  .engineering-pipeline .chapter-number {
+    color: var(--color-lime);
+  }
+  .pipeline-intro {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 36px 8%;
+    align-items: center;
+    margin-bottom: 52px;
+  }
+  .pipeline-metric {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .pipeline-metric strong {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    font-size: clamp(64px, 8.5vw, 122px);
+    line-height: 1.1;
+    letter-spacing: -0.065em;
+  }
+  .pipeline-metric strong span {
+    color: var(--color-lime);
+  }
+  .pipeline-metric > span {
+    color: #cadbcd;
+    font-size: 16px;
+  }
+  .pipeline-intro p {
+    color: #cadbcd;
+    font-size: 17px;
+    max-width: 58ch;
+    margin-top: 20px;
+  }
+  .engineering-page .engineering-pipeline .pipeline-panel {
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+  }
+  .engineering-pipeline .workflow-steps {
+    border-top: 1px solid #ffffff40;
+  }
+  .engineering-pipeline .workflow-steps h3 {
+    font-size: 22px;
+    line-height: 1.25;
+    letter-spacing: -0.03em;
+  }
+  .engineering-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+  }
+  .gallery-intro {
+    font-size: 18px;
+    margin: -16px 0 36px;
+  }
+  .engineering-gallery .project-screen {
+    aspect-ratio: 1.6;
+  }
+  .gallery-caption {
+    padding-top: 28px;
+  }
+  .gallery-caption .eyebrow {
+    margin-bottom: 14px;
+  }
+  .gallery-caption h3 {
+    font-size: clamp(27px, 3vw, 39px);
+  }
+  .gallery-caption > p:not(.eyebrow) {
+    margin-block: 18px;
+    font-size: 16px;
+    max-width: 56ch;
+  }
+  .gallery-caption > p.project-credit {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .engineering-teaching {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding-block: 40px 64px;
+    border-top: 1px solid var(--color-line);
+  }
+  .engineering-teaching .eyebrow {
+    margin-bottom: 12px;
+  }
+  .engineering-teaching h2 {
+    font-size: 32px;
+  }
+  .engineering-teaching p:not(.eyebrow) {
+    margin-top: 12px;
+  }
+  .engineering-teaching > .action {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 1000px) {
+  .engineering-page .system-map {
+    grid-template-columns: minmax(0, 0.8fr) 64px minmax(0, 1.2fr);
+    grid-template-areas: "sources a api" ". . c" ". . db" ". . b" ". . app";
+  }
+  .engineering-page .map-api ol {
+    display: block;
+  }
+  .engineering-page .map-api li + li {
+    margin-top: 10px;
+  }
+  .engineering-page .map-link-b {
+    min-height: 54px;
+  }
+  .engineering-page .map-link-b:before {
+    width: 1.5px;
+    height: 40px;
+    left: 50%;
+    top: 6px;
+    right: auto;
+  }
+  .engineering-page .map-link-b:after {
+    left: calc(50% - 3px);
+    top: 39px;
+    right: auto;
+    transform: rotate(135deg);
+  }
+  .engineering-page .map-link-b > span {
+    top: 16px;
+    left: calc(50% + 12px);
+  }
+  .engineering-gallery-grid {
+    gap: 28px;
+  }
+  .engineering-chapter {
+    flex-wrap: wrap;
+  }
+  .chapter-extra {
+    margin-left: 0;
+  }
+}
+@media (max-width: 700px) {
+  .engineering-page .section {
+    padding-block: 56px;
+  }
+  .engineering-chapter {
+    gap: 12px;
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+  }
+  .engineering-chapter h2 {
+    font-size: clamp(32px, 7.7vw, 50px);
+    flex: 1;
+  }
+  .chapter-extra {
+    flex-basis: 100%;
+    padding-left: 34px;
+  }
+  .chapter-extra .brand-logo {
+    width: 114px;
+  }
+  .system-intro h3,
+  .product-intro h3,
+  .pipeline-intro h3 {
+    font-size: 26px;
+  }
+  .system-intro p,
+  .product-intro p {
+    font-size: 16px;
+    margin-top: 14px;
+  }
+  .engineering-page .system-map {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-block: 28px 36px;
+  }
+  .engineering-page .map-node {
+    padding: 20px;
+  }
+  .engineering-page .map-link {
+    min-height: 52px;
+    height: 52px;
+  }
+  .engineering-page .map-link:before {
+    left: 24px;
+    top: 4px;
+    width: 1.5px;
+    height: 42px;
+    right: auto;
+    bottom: auto;
+  }
+  .engineering-page .map-link:after {
+    left: 21px;
+    top: 39px;
+    right: auto;
+    bottom: auto;
+    transform: rotate(135deg);
+  }
+  .engineering-page .map-link > span {
+    left: 40px;
+    top: 15px;
+    transform: none;
+  }
+  .engineering-page .decision-notes li {
+    grid-template-columns: 24px minmax(0, 1fr);
+    column-gap: 16px;
+    padding-block: 22px;
+  }
+  .engineering-page .decision-notes h4 {
+    font-size: 21px;
+  }
+  .engineering-page .decision-notes p {
+    grid-column: 2;
+    margin-top: 10px;
+    font-size: 15px;
+  }
+  .decisions-title {
+    font-size: 22px;
+  }
+  .product-stage {
+    padding: 8px;
+    margin-inline: -8px;
+  }
+  .engineering-product .project-screen {
+    aspect-ratio: 1.45;
+  }
+  .product-annotations {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .product-annotations > div {
+    border-bottom: 1px solid var(--color-line);
+    padding-bottom: 20px;
+  }
+  .product-annotations dd {
+    font-size: 15px;
+  }
+  .pipeline-intro {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 28px;
+  }
+  .pipeline-metric strong {
+    font-size: 76px;
+  }
+  .pipeline-intro p {
+    font-size: 16px;
+  }
+  .engineering-pipeline .workflow-steps h3 {
+    grid-column: 2;
+    font-size: 20px;
+  }
+  .engineering-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .gallery-intro {
+    font-size: 16px;
+    margin-top: -8px;
+  }
+  .gallery-caption {
+    padding-top: 22px;
+  }
+  .engineering-teaching {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready .engineering-page .system-map .map-link:before {
+    transform-origin: left;
+    transition: transform 0.55s ease 0.18s;
+  }
+  .reveal-ready
+    .engineering-page
+    .system-map:not(.is-revealed)
+    .map-link:before {
+    transform: scaleX(0);
+  }
+  .reveal-ready .engineering-page .system-map .map-link-c:before {
+    transform-origin: top;
+  }
+  .reveal-ready
+    .engineering-page
+    .system-map:not(.is-revealed)
+    .map-link-c:before {
+    transform: scaleY(0);
+  }
+  .reveal-ready .engineering-page .system-map .map-link-b:before {
+    transition-delay: 0.35s;
+  }
+  .reveal-ready
+    .engineering-page
+    .engineering-gallery-grid
+    > article:nth-child(2) {
+    transition-delay: 0.1s;
+  }
+}
+@layer components {
+  .engineering-pipeline em {
+    color: var(--color-lime);
+  }
+}
+/* On narrow screens both consumers branch from the backend spine. */
+@media (max-width: 1000px) {
+  .engineering-page .system-map {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    grid-template-areas: "sources sources" "a ." "api api" "b app" "c db";
+    align-items: stretch;
+  }
+  .engineering-page .map-link-a {
+    height: 52px;
+  }
+  .engineering-page .map-link-a:before {
+    top: 4px;
+    left: 18px;
+    width: 1.5px;
+    height: 42px;
+    right: auto;
+  }
+  .engineering-page .map-link-a:after {
+    top: 39px;
+    left: 15px;
+    right: auto;
+    transform: rotate(135deg);
+  }
+  .engineering-page .map-link-a > span {
+    top: 15px;
+    left: 34px;
+  }
+  .engineering-page .map-app,
+  .engineering-page .map-db {
+    margin-top: 24px;
+  }
+  .engineering-page .map-link-b,
+  .engineering-page .map-link-c {
+    height: auto;
+    min-height: 100%;
+    background: linear-gradient(#91ac7c, #91ac7c) 18px 0 / 1.5px 100% no-repeat;
+  }
+  .engineering-page .map-link-c {
+    background-size: 1.5px 50%;
+  }
+  .engineering-page .map-link-b:before,
+  .engineering-page .map-link-c:before {
+    left: 18px;
+    top: 50%;
+    width: 18px;
+    height: 1.5px;
+    bottom: auto;
+  }
+  .engineering-page .map-link-b:after,
+  .engineering-page .map-link-c:after {
+    top: 50%;
+    left: 28px;
+    bottom: auto;
+    transform: translateY(-50%) rotate(45deg);
+  }
+  .engineering-page .map-link-b > span,
+  .engineering-page .map-link-c > span {
+    display: none;
+  }
+}
+
+/* Fit concise chapters beneath the header; never clip or constrain longer copy. */
+@layer components {
+  .engineering-page .section {
+    padding-block: clamp(28px, 4svh, 48px);
+  }
+  .engineering-page section[id] {
+    scroll-margin-top: 0;
+  }
+  .engineering-page .engineering-chapter {
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+  }
+  .engineering-page .engineering-chapter h2 {
+    font-size: clamp(32px, 4.5vw, 64px);
+  }
+  .engineering-page .pipeline-intro {
+    margin-bottom: 28px;
+  }
+  .engineering-page .gallery-caption h3 {
+    font-size: clamp(26px, 2.4vw, 34px);
+  }
+  .engineering-page .gallery-caption {
+    padding-top: 20px;
+  }
+  .engineering-page .gallery-caption > p:not(.eyebrow) {
+    margin-block: 14px;
+  }
+}
+@media (min-width: 1000px) and (min-height: 700px) {
+  .engineering-page .engineering-product {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+    grid-template-areas: "chapter chapter" "intro intro" "preview notes" "preview action";
+    gap: 18px 32px;
+    min-height: calc(100svh - var(--site-header-height));
+    align-content: center;
+  }
+  .engineering-product > .engineering-chapter {
+    grid-area: chapter;
+    margin-bottom: 0;
+  }
+  .engineering-product .product-intro {
+    grid-area: intro;
+    max-width: none;
+    margin: 0 0 4px;
+  }
+  .engineering-product .product-intro h3 {
+    font-size: 28px;
+  }
+  .engineering-product .product-intro p {
+    margin-top: 8px;
+    font-size: 16px;
+  }
+  .engineering-product .product-stage {
+    grid-area: preview;
+    padding: 12px;
+    align-self: center;
+  }
+  .engineering-product .project-screen {
+    height: clamp(
+      200px,
+      calc(100svh - var(--site-header-height) - 380px),
+      390px
+    );
+    aspect-ratio: auto;
+  }
+  .engineering-product .product-annotations {
+    grid-area: notes;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    margin: 0;
+  }
+  .engineering-product .product-annotations dt {
+    margin-bottom: 6px;
+    font-size: 16px;
+  }
+  .engineering-product .product-annotations dd {
+    font-size: 15px;
+  }
+  .engineering-product > .action {
+    grid-area: action;
+    justify-self: start;
+    align-self: start;
+  }
+  .engineering-gallery .project-screen {
+    height: clamp(
+      170px,
+      calc(100svh - var(--site-header-height) - 490px),
+      310px
+    );
+    aspect-ratio: auto;
+  }
+}
+@layer components {
+  .engineering-page .section {
+    padding-block: clamp(56px, 5.5vw, 88px);
+  }
+  .engineering-page .band-continued > .section {
+    padding-top: 0;
+  }
+  .gallery-link {
+    display: inline-block;
+    transition: color 0.2s;
+  }
+  .gallery-link:hover {
+    color: var(--color-ink);
+  }
+  .engineering-page .engineering-system:not(.band-continued) .system-map {
+    margin-bottom: 0;
+  }
+}
+@media (min-width: 1000px) {
+  .system-intro,
+  .engineering-product .product-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: end;
+    max-width: none;
+  }
+  .system-intro p,
+  .engineering-product .product-intro p {
+    margin-top: 0;
+    justify-self: end;
+    max-width: 560px;
+  }
+  .engineering-gallery .project-screen {
+    height: clamp(170px, calc(100svh - var(--site-header-height) - 560px), 300px);
+  }
+  .engineering-product .project-screen {
+    height: clamp(200px, calc(100svh - var(--site-header-height) - 440px), 330px);
+  }
+  .engineering-page .engineering-chapter {
+    margin-bottom: 20px;
+  }
+  .engineering-page .system-intro {
+    margin-bottom: 16px;
+  }
+  .engineering-page .system-intro p {
+    font-size: 16px;
+  }
+  .engineering-page .engineering-product {
+    row-gap: 12px;
+  }
+  .engineering-page .engineering-product .product-stage {
+    padding: 8px;
+  }
+  .engineering-page .engineering-system .system-map {
+    margin-top: 16px;
+  }
+  .engineering-page .gallery-caption {
+    padding-top: 14px;
+  }
+  .engineering-page .gallery-caption h3 {
+    font-size: clamp(24px, 2.1vw, 30px);
+  }
+  .engineering-page .gallery-caption > p:not(.eyebrow) {
+    margin-block: 10px 0;
+  }
+}
+@media (min-width: 1000px) {
+  .engineering-page .engineering-gallery-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(56px, 6vw, 88px);
+  }
+  .engineering-page .engineering-gallery .project-screen {
+    height: clamp(320px, calc(100svh - var(--site-header-height) - 300px), 720px);
+  }
+  .engineering-page .gallery-caption {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 48px;
+    align-items: end;
+    padding-top: 22px;
+  }
+  .engineering-page .gallery-caption > .eyebrow,
+  .engineering-page .gallery-caption > h3 {
+    grid-column: 1;
+  }
+  .engineering-page .gallery-caption > p:not(.eyebrow) {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: end;
+    justify-self: end;
+    max-width: 520px;
+    margin: 0;
+  }
+}
+@media (min-width: 1000px) and (min-height: 700px) {
+  .engineering-page .engineering-product {
+    min-height: 0;
+    padding-bottom: clamp(24px, 3vw, 40px);
+  }
+}
+@media (max-width: 700px) {
+  .engineering-page .engineering-chapter {
+    margin-bottom: 24px;
+  }
+  .engineering-page .section {
+    padding-block: 32px;
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "petar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.17.1",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "node --import tsx scripts/validate.ts && next build --webpack && node scripts/security.mjs",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "assets": "node scripts/assets.mjs",
+    "preview": "python3 scripts/preview.py"
+  },
+  "dependencies": {
+    "next": "16.3.7",
+    "posthog-js": "^1.438.12",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@playwright/test": "^1.55.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.3.7",
+    "prettier": "^3.6.0",
+    "sharp": "^0.34.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^3.2.0"
+  }
+}
